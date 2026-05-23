@@ -74,7 +74,7 @@ https://github.com/Sceptiques-du-Quebec/brick-breaqueer/issues
 
 ## ⚖️ Licence
 
-Open source, généralement sous licence MIT.  
+Open source, sous licence MIT.  
 Voir les fichiers LICENSE de chaque projet pour les détails.
 
 ---
